@@ -1,3 +1,4 @@
+//Smoke test for successful login
 const { test, expect } = require('../../fixtures/testfixtures');
 const loginData = require ('../../test-data/loginData');
 test('verify successful login - Smoke Test', async ({loginPage, page}) => {
